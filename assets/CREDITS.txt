@@ -1,0 +1,11 @@
+Crediti asset stock (Pexels License: uso libero, attribuzione non obbligatoria)
+
+hero.mp4 / hero-m.mp4 / hero.jpg - Ceppi messi in piedi che bruciano nel focolare, fondo nero
+  (richiama il "ceppo" verticale che bruciano sul loro fogher) - Pexels video 37494805
+  https://www.pexels.com/video/cozy-fireplace-with-burning-logs-37494805/
+fagioli.jpg - Fagioli borlotti freschi, primo piano - Pexels 39192757 - https://www.pexels.com/photo/39192757/
+funghi.jpg  - Cesto di vimini con funghi di bosco, fondo scuro - Pexels 41301838 - https://www.pexels.com/photo/41301838/
+agnello.jpg - Arrosto (agnello) su piatto, tavolo rustico - Pexels 31372375 - https://www.pexels.com/photo/31372375/
+faggeta.jpg - Faggeta in autunno, foglie a terra (come il Cansiglio; non e' il Cansiglio) - Pexels 40843992 - https://www.pexels.com/photo/40843992/
+
+logo.png e le foto in assets/own/ vengono dal sito ufficiale www.osteriaalfogher.it: vedi own/SOURCE.txt

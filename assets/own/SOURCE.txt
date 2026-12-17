@@ -1,0 +1,11 @@
+Foto del locale prese dal sito ufficiale www.osteriaalfogher.it (WordPress 2017: Home, Chi siamo, Specialita', Gallery, Contatti, Territorio).
+Risoluzione originale (quasi tutte 800x500, alcune 1920x700): non ingrandite. Uso solo per anteprima proposta ai titolari.
+Il logo (assets/logo.png, PNG trasparente 216x174, bordeaux, alari del focolare + "Osteria al Fogher") e' quello del sito ufficiale.
+
+Il fogher e il fuoco: fogher-focolare-sala, fogher-panche, fogher-fuoco, focolare-alari, ceppo-brace, ceppo-fiamma, ceppo-fiamma-wide, ceppo-misura
+Esterno: insegna-ferro-battuto (insegna in ferro su muro di sasso, scuri verdi), ingresso-pietra
+Sale: salone, salone-tavola, saletta-panche, sala-wide, tavola-fiori-wide, bar-mescita, banco-insegna-dal-1925
+Storia di famiglia: ritratti-antenati (ritratto a olio), foto-antenati, ritratto-storico, oggetti-antichi-bicicletta, radio-antica
+Piatti: ciabattone-brace, ciabattone-brace-wide, ciabattone-banco, prosciutto-cervo, tagliatelle-ragu-capriolo, tagliatelle-fatte-a-mano,
+        minestra-fagioli, sciosele-lumache, capriolo-polenta, capriolo-polenta-2, agnello-alpagoto (piccola), torta-di-mele, torta-cioccolato, dolci-frittelle
+Territorio: lago-santa-croce, alpago-dall-alto, alpago-autunno, cansiglio-faggi, cansiglio-foresta
